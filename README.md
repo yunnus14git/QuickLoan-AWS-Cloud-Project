@@ -65,6 +65,35 @@ QuickLoan-AWS-Cloud-Project/
 
 AWS infrastructure configuration, database setup, load balancing, Auto Scaling, CloudWatch alarms, and application screenshots are available in the `screenshot/` directory.
 
+## AWS Project Screenshots
+
+### VPC Architecture
+![VPC](screenshot/vpc.png)
+
+### Subnets
+![Subnets](screenshot/subnet.png)
+
+### Load Balancer
+![Load Balancer](screenshot/LB.png)
+
+### Target Group
+![Target Group](screenshot/TG.png)
+
+### Auto Scaling Group
+![Auto Scaling](screenshot/ASG.png)
+
+### CloudWatch Alarms
+![CloudWatch Alarms](screenshot/alarms.png)
+
+### Database
+![Database](screenshot/database.png)
+
+### S3 Bucket
+![S3](screenshot/s3.png)
+
+### Web Application
+![Web Application](screenshot/web%20overview.png)
+
 ## Security Considerations
 - Database credentials are not hardcoded in the shared source code.
 - Environment variables are used for database configuration.
