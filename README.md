@@ -1,3 +1,3 @@
 ## Architecture Diagram
 
-![QuickLoan AWS Architecture](architecture-diagram.jpeg)
+![QuickLoan AWS Architecture](architecture-diagram.png)
